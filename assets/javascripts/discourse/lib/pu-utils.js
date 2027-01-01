@@ -42,7 +42,7 @@ export function removeUniformCanvas(container, logTag = null) {
     return existing;
 }
 
-import getURL from "discourse-common/lib/get-url";
+import getURL from "discourse/lib/get-url";
 
 const PLUGIN_BASE = "/plugins/discourse-project-uniform";
 const PLUGIN_BASE_URL = getURL(PLUGIN_BASE);

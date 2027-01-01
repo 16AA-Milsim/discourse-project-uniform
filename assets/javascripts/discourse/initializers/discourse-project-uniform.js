@@ -1,4 +1,4 @@
-// discourse-project-uniform.js.es6
+// discourse-project-uniform.js
 
 // Import Discourse plugin API helper
 import { withPluginApi } from "discourse/lib/plugin-api";
@@ -242,8 +242,8 @@ export default {
     initialize(container) {
         // Use the Discourse plugin API (min version 0.8.26)
         withPluginApi("0.8.26", (api) => {
-            const siteSettings = container.lookup("site-settings:main");
-            const site = container.lookup("site:main");
+            const siteSettings = container.lookup("service:site-settings");
+            const site = container.lookup("service:site");
             setAssetCacheData({
                 cacheKey: site?.project_uniform_cache_key,
                 assetTokens: site?.project_uniform_asset_tokens

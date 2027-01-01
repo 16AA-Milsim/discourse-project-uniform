@@ -1,7 +1,7 @@
 import { prepareAndRenderImages } from "discourse/plugins/discourse-project-uniform/discourse/lib/pu-prepare";
 import { awards, groupTooltipMapLC } from "discourse/plugins/discourse-project-uniform/discourse/uniform-data";
 import { setAssetCacheData } from "discourse/plugins/discourse-project-uniform/discourse/lib/pu-utils";
-import getURL from "discourse-common/lib/get-url";
+import getURL from "discourse/lib/get-url";
 
 function parseJson(value, fallback) {
   if (!value) return fallback;
