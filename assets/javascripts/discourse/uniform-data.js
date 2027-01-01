@@ -413,6 +413,8 @@ export const ranks = deepFreeze([
 ]);
 
 
+export const officerRanks = deepFreeze(ranks.filter(r => r.category === "officer").map(r => r.name));
+export const enlistedRanks = deepFreeze(ranks.filter(r => r.category === "enlisted").map(r => r.name));
 
 // ---------- groups/images ----------
 export const paraCollarImageEnlisted = puPaths.group("para__v2.png");
